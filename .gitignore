@@ -1,9 +1,13 @@
-./fat-attention
+fat-attention
 **/__pycache__/
 .vscode
 **/results-tpot-all.json
 **/temp.py
 **/*.bin
+**/*.msgpack
+**/*.log
+**/ablation_logs/*.txt
+**/fineweb_checkpoints/*.txt
 training_logs/
 training_report.md
-./GTA/benchmarks/old
+GTA/benchmarks/old/
